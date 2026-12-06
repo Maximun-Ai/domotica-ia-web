@@ -2,7 +2,7 @@
 
 **Sitio Web Profesional de Domótica Inteligente con IA Offline**
 
-[![GitHub](https://img.shields.io/badge/GitHub-2528345%2Fdomotica--ia--web-blue?logo=github)](https://github.com/2528345/domotica-ia-web)
+[![GitHub](https://img.shields.io/badge/GitHub-Maximun--Ai%2Fdomotica--ia--web-blue?logo=github)](https://github.com/Maximun-Ai/domotica-ia-web)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-19-blue?logo=react)](https://react.dev/)
