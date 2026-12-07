@@ -434,3 +434,8 @@ Para soporte y preguntas:
 ---
 
 Última actualización: Febrero 6, 2026
+
+
+## Palabras clave para búsqueda
+
+TypeScript, React, Vite, Vitest, domótica, automatización del hogar, IA local, backend self-hosted, almacenamiento local y despliegue offline-first.
